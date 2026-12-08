@@ -5,7 +5,7 @@ import react from '@vitejs/plugin-react'
 const DEFAULT_SITE_URL = 'https://slate-ai-nu.vercel.app'
 
 // Public, indexable pages. /app/* is signed-in UI and stays out of the sitemap.
-const SITEMAP_PATHS = ['/', '/terms', '/privacy']
+const SITEMAP_PATHS = ['/', '/terms', '/privacy', '/delete-account']
 
 // Fills the site URL into the places a static file needs it: %SITE_URL% in index.html (Open Graph
 // image, canonical, structured data) and generated sitemap.xml / robots.txt. Moving to a custom

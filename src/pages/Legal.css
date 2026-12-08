@@ -57,7 +57,8 @@
     font-size: 16px;
   }
   
-  .legal-content ul {
+  .legal-content ul,
+  .legal-content ol {
     margin: 20px 0;
     padding-left: 30px;
   }
@@ -109,3 +110,10 @@
     }
   }
   
+  .legal-content h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text);
+    margin-top: 32px;
+    margin-bottom: 12px;
+  }
